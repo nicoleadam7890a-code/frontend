@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Portfolio</title>
+    <link href="style.css" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <div class="logo">
+      <h1>Aditya Narayan Gupta</h1>
+      <p>B.Tech Student | Software Development Intern Candidate</p>
+    </div>
+    <nav>
+      <a class="active">Home</a>
+      <a>About</a>
+      <a>Skills</a>
+      <a>Education</a>
+      <a>Projects</a>
+      <a>Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <h2>Hi, I'm Aditya Narayan Gupta</h2>
+      <h3>B.Tech Student & Aspiring Software Developer</h3>
+      <p>
+        Second-year B.Tech student (CGPA 7.00) with hands-on experience building and
+        shipping software across machine learning, mobile projects.
+        Comfortable with C,Java and Python, and eager to learn new technologies on a real
+        engineering team.
+      </p>
+      <button class="btn">Download CV</button>
+    </div>
+    <div class="hero-img">
+      <img src="aditya.jpeg" alt="Your Photo">
+    </div>
+  </section>
+
+  <!-- About / Skills / Education -->
+  <section class="grid3" id="about">
+    <div>
+      <div class="section-title">👤 About Me</div>
+      <p>I am passionate about cybersecurity and artificial intelligence,
+        with a strong curiosity for emerging technologies. I enjoy learning
+        how systems work, exploring security concepts, solving technical
+        problems, and building projects that combine software, AI, and
+        cybersecurity. I am continuously improving my skills through
+        hands-on projects, competitions, and practical learning.</p>
+    </div>
+
+    <div id="skills">
+      <div class="section-title">💻 Skills</div>
+      <ul>
+        <li>C</li>
+        <li>Java</li>
+        <li>Python</li>
+        <li>Data Structures & Problem Solving</li>
+        <li>Machine Learning Basics</li>
+        <li>Git & Version Control</li>
+        <li>Arduino / Sensor Integration</li>
+        <li>UI/UX (Figma)</li>
+        <li>Operating system & Linux</li>
+        <li>Networking </li>
+      </ul>
+    </div>
+
+    <div id="education">
+      <div class="section-title">🎓 Education</div>
+      <table>
+        <tr><th>Qualification</th><th>Institute</th><th>Year</th><th>Score</th></tr>
+        <tr><td>B.Tech (Engineering)</td><td>G.L.A University</td><td>1st Yr</td><td>7.00 CGPA</td></tr>
+        <tr><td>12th (PCM + CS)</td><td>Nehru International Public School</td><td>2025</td><td>65.78%</td></tr>
+        <tr><td>10th</td><td>Nehru International Public School</td><td>2023</td><td>72.75%</td></tr>
+      </table>
+    </div>
+  </section>
+
+  <!-- Projects + Socials / Contact -->
+  <section class="grid3" id="projects">
+    <div style="grid-column: span 2;">
+      <div class="section-title">💼 Projects</div>
+      <div class="projects-row">
+        <div class="project-card">
+          <h4>1. ScamBait</h4>
+          <p>Cybersecurity honeypot system designed to interact with potential
+        scammers and collect intelligence from scam messages and calls.
+        The project focuses on analyzing scam communication, extracting
+        useful details, and studying attacker behavior for cybersecurity
+        research and awareness.</p>
+          <a href="#">View Project</a>
+        </div>
+        <div class="project-card">
+          <h4>2. Osteo AI – Osteoporosis Prediction System</h4>
+          <p>AI-powered healthcare application that predicts osteoporosis risk
+        using patient health and demographic data. The project uses machine
+        learning techniques for data preprocessing, feature scaling, model
+        training, and risk prediction, with an interactive interface for
+        users to enter patient information and receive predictions.</p>
+          <a href="#">View Project</a>
+        </div>
+        <div class="project-card">
+          <h4>3. Smart Home Automation System</h4>
+          <p>Full-stack smart home automation application integrated with an
+        ESP32-based IoT system. The project uses sensors to collect real-time
+        environmental and device data, while the application allows users
+        to monitor and control connected home devices. Combines embedded
+        systems, IoT communication, backend services, and a responsive
+        application interface.</p>
+          <a href="#">View Project</a>
+        </div>
+      </div>
+
+      <div class="section-title" style="margin-top:30px;">🔗 Connect with me</div>
+      <div class="socials">
+        <a href="https://www.linkedin.com/in/aditya-gupta-47181727a/" target="_blank">in</a>
+        <a href="https://github.com/nicoleadam7890a-code" target="_blank">gh</a>
+        <a href="mailto:aditya0318d@gmail.com">@</a>
+      </div>
+    </div>
+
+    <div id="contact">
+      <div class="section-title">📧 Contact Me</div>
+      <p style="font-size:14px; margin-bottom:10px; color:#444;">
+        aditya0318d@gmail.com<br>
+        +91-7303646957
+      </p>
+      <form>
+        <label>Name</label>
+        <input type="text" placeholder="Enter your name">
+        <label>Email</label>
+        <input type="email" placeholder="Enter your email">
+        <label>Message</label>
+        <textarea rows="4" placeholder="Type your message..."></textarea>
+        <div class="form-buttons">
+          <button type="submit" class="btn">Send Message</button>
+          <button type="reset" class="btn-reset">Reset</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2026 Aditya Narayan Gupta. All Rights Reserved.
+  </footer>
+
+</body>
+</html>
